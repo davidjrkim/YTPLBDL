@@ -1,4 +1,4 @@
-# YouTube Playlist Audio Downloader
+# YouTube Playlist Bulk Download
 
 A simple wrapper around [yt-dlp](https://github.com/yt-dlp/yt-dlp) that downloads any public YouTube playlist as tagged MP3 files with embedded album art.
 
